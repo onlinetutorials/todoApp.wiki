@@ -1,6 +1,8 @@
-Welcome to the To DO App wiki!
+**Welcome to the To DO App wiki!**
 
-This is an Educational AngularJS Web Application. In this Web App you can find the source code of the To Do Web App we built from scratch till production during the course. 
+This is an Educational AngularJS Web Application. In this Web App you can find the source code of the To Do Web App we built from scratch till production during the course.
+
+You can find the Web App here: [Simple To Do Web App](http://simpletodosapp.com)
 
 This educational web app contains following features:
 
